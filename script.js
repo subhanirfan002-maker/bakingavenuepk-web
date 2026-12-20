@@ -3,7 +3,7 @@
 // =====================================================
 
 // Store ka WhatsApp number (0 hata kar aage 92 lagaya hai)
-var whatsappNumber = "923243376198";
+var whatsappNumber = "923243276198";
 
 // Saare products ki list. Har product ki apni details hain.
 // name = naam, category = qism, price = qeemat (PKR),
